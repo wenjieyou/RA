@@ -1,0 +1,8 @@
+本研究数据来源于福建医科大学附属福清医院2012年1月至2026年4月期间的电子病案首页出院诊断记录，原始数据集共包含97,523条住院记录，涉及70,962例唯一住院号患者。
+
+以出院诊断字段中类风湿关节炎（Rheumatoid Arthritis, RA）相关诊断术语（含“类风湿关节炎”“类风湿性关节炎”“血清反应阳性/阴性的类风湿关节炎”等多种规范化及习惯性书写变体）为筛选条件，采用正则表达式（Regular Expression）全文匹配策略进行病例检索，共命中2,005条符合RA诊断标准的住院记录。在此基础上，通过按住院号聚合的全病程共病汇总策略（详见2.3节），最终获得1,315例确诊RA的唯一患者，构成本研究人（person）维度分析队列的主体。
+
+
+Data for this study were derived from the discharge diagnosis records found on the face sheets of electronic medical records at Fuqing Hospital Affiliated to Fujian Medical University, covering the period from January 2012 to April 2026. The raw dataset comprised 97,523 hospitalization records involving 70,962 unique patients (identified by hospital admission numbers).
+
+Case identification was conducted using a full-text matching strategy based on regular expressions, with diagnostic terms related to rheumatoid arthritis (RA)—including standardized terms and common writing variants such as "Rheumatoid Arthritis" and "seropositive/seronegative rheumatoid arthritis"—serving as the screening criteria. This process yielded 2,005 hospitalization records meeting the diagnostic criteria for RA. Subsequently, a strategy aggregating comorbidities across the entire clinical course based on hospital admission numbers (detailed in Section 2.3) was applied to identify 1,315 unique, confirmed RA patients, who formed the core cohort for the patient-level analysis in this study.
