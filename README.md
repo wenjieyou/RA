@@ -1,3 +1,3 @@
-针对类风湿关节炎（RA）共病演变、网络分析及预后风险预测的完整研究代码与实验结果。本项目基于福建医科大学附属福清医院14年（2012–2026） 的真实世界住院数据（RWD），通过自然语言处理（NLP）与机器学习技术，实现了从非结构化文本解析到预后精准预测的全链路闭环。
+针对类风湿关节炎（RA）共病演变、网络分析及预后风险预测的完整研究代码与实验结果。本项目基于福建医科大学附属福清医院14年（2012–2026） 的真实世界住院数据（RWD），通过自然语言处理（NLP）与机器学习技术，实现从非结构化文本解析到预后精准预测的全链路闭环。
 
 This repository contains the complete research code and experimental results regarding the evolution of comorbidities, network analysis, and prognostic risk prediction for rheumatoid arthritis (RA). Based on 14 years (2012–2026) of real-world inpatient data (RWD) from Fuqing Hospital Affiliated to Fujian Medical University, the project utilizes natural language processing (NLP) and machine learning techniques to establish an end-to-end, closed-loop workflow—spanning from the parsing of unstructured text to precise prognostic prediction.
