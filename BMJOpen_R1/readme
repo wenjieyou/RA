@@ -1,28 +1,21 @@
 This repository contains the complete analytical pipeline and reproducible Python scripts for the manuscript **"Comorbidity profile, order of first recording and a provisional risk index in rheumatoid arthritis: a single-centre retrospective cohort study in Fujian, China"** (BMJ Open, Major Revision R1 / v8).
 
----
-
-## 📌 Major Methodological Revisions in Version 8 (R1 Release)
+Major Methodological Revisions in Version 8 (R1 Release)
 
 In response to reviewer feedback during the peer-review process, the core analytical code underwent a comprehensive methodological overhaul (v8 release):
-
-1. **Elimination of Predictive Data Leakage**:
-   - Shifted prediction modeling from whole-course patient-level aggregation to **index-discharge cross-validation**.
+1. Elimination of Predictive Data Leakage:
+   - Shifted prediction modeling from whole-course patient-level aggregation to index-discharge cross-validation.
    - Applied `StratifiedGroupKFold` (grouped by patient ID) to strictly isolate training and validation folds, ensuring feature scaling and score computations occur strictly within training folds.
-2. **Unified 52-Category ICD-10 Comorbidity Dictionary**:
+2. Unified 52-Category ICD-10 Comorbidity Dictionary:
    - Replaced multi-version legacy dictionaries with a standardized, clinician-reviewed 52-category ICD-10 dictionary mapped across 11 organ systems (`RA_shared_R1v8.py`).
-3. **Rigorous False Discovery Rate (FDR) Control**:
+3. Rigorous False Discovery Rate (FDR) Control:
    - Implemented Benjamini–Hochberg FDR (\\(q < 0.05\\)) across all high-dimensional subgroup hypothesis tests (sex disparities, age trends, etiology associations).
-4. **Outlier & Sensitivity Auditing**:
+4. Outlier & Sensitivity Auditing:
    - Added post-hoc sensitivity analyses for high-frequency admission leverage points, alternative 30-day readmission definitions (unadjusted vs. any readmission), and BACI provenance alignments.
 
----
-
-## 📁 Repository Structure & Script Modules
+Repository Structure & Script Modules
 
 The pipeline is modularized into four sequential processing scripts supported by a shared infrastructure file:
-
-```text
 .
 ├── RA_shared_R1V8.py                        # Central utility module (ICD-10 dictionary, regex, cohort building, BH-FDR)
 ├── BMJOpenR1_RA1_数据预处理与共病提取_V8.py   # Module 1: Data Preprocessing & Baseline Comorbidity Extraction
@@ -30,4 +23,3 @@ The pipeline is modularized into four sequential processing scripts supported by
 ├── BMJOpenR1_RA3_共病序列分析与网络分析_V8.py   # Module 3: Temporal Sequence & Co-occurrence Network Mining
 ├── BMJOpenR1_RA4_共病指数计算与风险预测_V8.py   # Module 4: Provisional RA-BACI Construction & Readmission Modeling
 └── RA_figures_R1V8.py                        # Automated Publication-Ready Figure Generation Engine
-
