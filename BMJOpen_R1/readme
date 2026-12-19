@@ -9,7 +9,7 @@ In response to reviewer feedback during the peer-review process, the core analyt
 2. Unified 52-Category ICD-10 Comorbidity Dictionary:
    - Replaced multi-version legacy dictionaries with a standardized, clinician-reviewed 52-category ICD-10 dictionary mapped across 11 organ systems (`RA_shared_R1v8.py`).
 3. Rigorous False Discovery Rate (FDR) Control:
-   - Implemented Benjamini–Hochberg FDR (\\(q < 0.05\\)) across all high-dimensional subgroup hypothesis tests (sex disparities, age trends, etiology associations).
+   - Implemented Benjamini–Hochberg FDR (q < 0.05) across all high-dimensional subgroup hypothesis tests (sex disparities, age trends, etiology associations).
 4. Outlier & Sensitivity Auditing:
    - Added post-hoc sensitivity analyses for high-frequency admission leverage points, alternative 30-day readmission definitions (unadjusted vs. any readmission), and BACI provenance alignments.
 
